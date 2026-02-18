@@ -1,0 +1,8 @@
+C:\MEINE SACHEN\FAECHER\CSH\KaffeModellErweitert\KaffeModellErweitert\bin\Debug\KaffeModellErweitert.exe.config
+C:\MEINE SACHEN\FAECHER\CSH\KaffeModellErweitert\KaffeModellErweitert\bin\Debug\KaffeModellErweitert.exe
+C:\MEINE SACHEN\FAECHER\CSH\KaffeModellErweitert\KaffeModellErweitert\bin\Debug\KaffeModellErweitert.pdb
+C:\MEINE SACHEN\FAECHER\CSH\KaffeModellErweitert\KaffeModellErweitert\obj\Debug\KaffeModellErweitert.csproj.AssemblyReference.cache
+C:\MEINE SACHEN\FAECHER\CSH\KaffeModellErweitert\KaffeModellErweitert\obj\Debug\KaffeModellErweitert.csproj.SuggestedBindingRedirects.cache
+C:\MEINE SACHEN\FAECHER\CSH\KaffeModellErweitert\KaffeModellErweitert\obj\Debug\KaffeModellErweitert.csproj.CoreCompileInputs.cache
+C:\MEINE SACHEN\FAECHER\CSH\KaffeModellErweitert\KaffeModellErweitert\obj\Debug\KaffeModellErweitert.exe
+C:\MEINE SACHEN\FAECHER\CSH\KaffeModellErweitert\KaffeModellErweitert\obj\Debug\KaffeModellErweitert.pdb

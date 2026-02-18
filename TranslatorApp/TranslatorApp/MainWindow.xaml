@@ -1,0 +1,85 @@
+﻿<Window x:Class="TranslatorApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Translator"
+        Height="450"
+        Width="800"
+        Background="#2B2B2B">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- TOP BAR -->
+        <StackPanel Grid.Row="0" Grid.ColumnSpan="3"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Center"
+                    Margin="0,0,0,20">
+
+            <Label Content="FROM"
+                   Foreground="White"
+                   VerticalAlignment="Center"
+                   Margin="0,0,5,0"/>
+
+            <ComboBox x:Name="cb_Source_Language"
+                      Width="140"
+                      Margin="0,0,20,0"/>
+
+            <Button x:Name="btn_translate"
+                    Content="Translate"
+                    Width="100"
+                    Margin="0,0,20,0"
+                    Click="Btn_translate_click"/>
+
+            <Label Content="TO"
+                   Foreground="White"
+                   VerticalAlignment="Center"
+                   Margin="0,0,5,0"/>
+
+            <ComboBox x:Name="cb_Target_Language"
+                      Width="140"/>
+        </StackPanel>
+
+        <!-- INPUT -->
+        <Border Grid.Row="1" Grid.Column="0"
+                Background="#FF618092"
+                CornerRadius="8"
+                Padding="10"
+                Margin="0,0,10,0">
+            <RichTextBox x:Name="rtb_Input"
+                         Foreground="Black"
+                         Background="Transparent"
+                         BorderThickness="0" FontFamily="Bahnschrift Light" FontSize="13" SelectionBrush="#FF1469AC"/>
+        </Border>
+
+        <!-- ARROW -->
+        <TextBlock Grid.Row="1" Grid.Column="1"
+                   Text="→"
+                   FontSize="40"
+                   Foreground="White"
+                   VerticalAlignment="Center"
+                   HorizontalAlignment="Center"/>
+
+        <!-- OUTPUT -->
+        <Border Grid.Row="1" Grid.Column="2"
+                Background="#FF96739E"
+                CornerRadius="8"
+                Padding="10"
+                Margin="10,0,0,0">
+            <RichTextBox x:Name="rtb_Output"
+                         IsReadOnly="True"
+                         Foreground="White"
+                         Background="Transparent"
+                         BorderThickness="0"/>
+        </Border>
+
+    </Grid>
+</Window>

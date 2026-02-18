@@ -1,0 +1,16 @@
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\bin\Debug\KontaktListe.exe.config
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\bin\Debug\KontaktListe.exe
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\bin\Debug\KontaktListe.pdb
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe.csproj.AssemblyReference.cache
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe.csproj.SuggestedBindingRedirects.cache
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\MainWindow.g.cs
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\App.g.cs
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe_MarkupCompile.cache
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe_MarkupCompile.lref
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\MainWindow.baml
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe.g.resources
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe.Properties.Resources.resources
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe.csproj.GenerateResource.cache
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe.csproj.CoreCompileInputs.cache
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe.exe
+C:\MEINE SACHEN\FAECHER\CSH\KontaktListe\KontaktListe\obj\Debug\KontaktListe.pdb
