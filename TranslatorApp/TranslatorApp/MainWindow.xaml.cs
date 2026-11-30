@@ -19,7 +19,7 @@ namespace TranslatorApp
     public partial class MainWindow : Window
     {
         #region APIkey
-        private const string DeepLAPIkey = "9271526d-ae13-4759-8db9-c5026a3d523c:fx";
+        private const string DeepLAPIkey = DeepLKey;
         #endregion
 
         DeepL.Translator translator;
